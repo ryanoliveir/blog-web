@@ -4,7 +4,7 @@ import BackgroundHero from "../../assets/background-hero.svg";
 function Hero() {
   return (
     <div className="flex justify-between">
-      <div className="md:w-160 flex flex-col gap-8 item text-center items-center  md:items-start">
+      <div className="md:w-160 flex flex-col gap-8 item text-center md:text-start items-center  md:items-start">
         <p className="text-heading-hg">
           Venda seus produtos como afiliado em um único lugar
         </p>
